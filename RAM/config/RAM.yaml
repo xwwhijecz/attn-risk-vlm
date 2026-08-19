@@ -1,0 +1,20 @@
+model_class: RAMNet
+
+model_params:
+  h_dim: 256
+  x_dim: 2048
+
+train_params:
+  strategy: full    # full or mini
+  epoch: 22
+  batch_size: 1     # forever 1
+  lr: 0.0001
+  resume: False
+  ckpt_file: None
+  tl: False
+
+test_params:
+  strategy: full    # mini or full
+  phase: 5s         # 5s, 4s or 2s
+  batch_size: 1
+  no_workers: 8

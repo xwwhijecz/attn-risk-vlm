@@ -1,0 +1,16 @@
+/DAM/train_runs
+/DAM/__pycache__
+/DAM/network/__pycache__
+/DAM/data_utils/__pycache__
+/DAM/cache
+
+/RAM/__pycache__
+/RAM/models/__pycache__
+/RAM/feat_extract/src/__pycache__
+/RAM/result
+/RAM/charts
+
+*.log
+
+/VIM/result
+/VIM/*.jpg
